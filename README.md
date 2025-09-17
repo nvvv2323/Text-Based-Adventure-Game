@@ -36,10 +36,26 @@ Object-Oriented Design (in a single-class context):
 The code is structured with separate methods (playGame, createAllStories) to encapsulate distinct functionalities, promoting code reusability and clarity.
 
 
-Control Flow:
+HOW TO PLAY :
 
-while Loops: The central game loop uses a while (true) structure to continuously run the game until a win or exit condition is met.
+1. Run the Main File: Navigate to the AdventureGame.java file and run the main method using a Java IDE .
 
-if-else if Statements: Used to process user commands, validating input and executing specific actions based on the player's choices.
+2. Choose a Story: At the start, the program will prompt you to select one of the available stories by entering a number.
 
-String Manipulation: Demonstrates practical use of toLowerCase(), trim(), and split() methods to parse and interpret user commands reliably.
+3. Give Commands: Use the following commands to interact with the game:
+
+. go [direction] - Move to a new location.
+
+. take [item] - Pick up an item.
+
+. inventory or i - View your collected items.
+
+. look - Re-read the room description.
+
+. quit - Exit the game.
+
+
+TECHNOLOGIES USED : 
+Language: Java
+
+Platform: Console/Command Line
